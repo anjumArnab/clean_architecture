@@ -1,7 +1,5 @@
 # Clean Architecture in Flutter: Complete WH Questions Guide
 
-## Complete Clean Architecture with WH Questions
-
 ```
 lib/
 ├── core/                            WHAT is shared across ALL features?
